@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>С днём рождения, Аруна Тазабекова 🎉</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap"
+			rel="stylesheet"
+		/>
+		<meta
+			name="description"
+			content="Поздравительный сайт для Аруны Тазабековой — IT-преподавательницы, 24 года."
+		/>
+	</head>
+	<body>
+		<div class="wrap">
+			<div class="card" role="main">
+				<canvas class="confetti-canvas" id="confetti"></canvas>
+				<header>
+					<div class="avatar" aria-hidden="true">
+						<img src="./Aruna.jpg" alt="" />
+					</div>
+					<div class="title">
+						<h1>С днём рождения, Аруна Тазабекова 🎉</h1>
+						<p>IT-преподавательница • Наставница • Весёлая и креативная</p>
+						<div class="age-badge">24 года</div>
+					</div>
+					<div
+						style="
+							display: flex;
+							flex-direction: column;
+							gap: 8px;
+							align-items: flex-end;
+						"
+					>
+						<button class="btn" id="openGift">Открыть поздравление</button>
+						<button class="btn ghost" id="toggleConf">Откл/Вкл конфетти</button>
+					</div>
+				</header>
+
+				<div class="grid">
+					<section class="panel bio">
+						<h3>Немного о Арине</h3>
+						<p>
+							Аруна — талантливая IT‑преподавательница, которая вдохновляет
+							учеников пробовать новое и создавать реальные проекты. За её 24
+							года — множество улыбок, решённых багов и запущенных стартап‑идей.
+							Этот мини‑сайт — чтобы поблагодарить её за терпение и энергию.
+						</p>
+
+						<div class="projects">
+							<div class="chip">👩‍💻 Веб‑разработка</div>
+							<div class="chip">🤖 Робототехника</div>
+							<div class="chip">🎨 UI / дизайн</div>
+						</div>
+
+						<div class="buttons">
+							<a class="btn" href="#" id="downloadBtn">Скачать открытку</a>
+							<button class="btn ghost" id="messageBtn">
+								Оставить сообщение
+							</button>
+						</div>
+					</section>
+
+					<aside class="panel right">
+						<div class="stat">
+							<div>
+								<small>Уроки</small>
+								<div class="num">120+</div>
+							</div>
+							<div>
+								<small>Учеников</small>
+								<div class="num">450+</div>
+							</div>
+						</div>
+						<div style="height: 8px"></div>
+						<div class="panel" style="padding: 14px">
+							<h4 style="margin: 0 0 8px 0">Подарок дня</h4>
+							<p style="margin: 0; color: var(--muted)">
+								Пусть сегодня будет много тёплых слов, вдохновения и новых идей!
+								Нажми "Открыть поздравление" — там сюрприз.
+							</p>
+						</div>
+
+						<div style="margin-top: auto">
+							<small>Контакты</small>
+							<p style="margin: 6px 0 0 0; color: var(--muted)">
+								insta: @arunastudy<br />Telegram: @@aruna_study
+							</p>
+						</div>
+					</aside>
+				</div>
+
+				<footer>
+					<div>Сделано с ❤ специально для Аруны</div>
+					<div style="opacity: 0.9">2025</div>
+				</footer>
+
+				<!-- Modal -->
+				<div class="modal" id="modal">
+					<div class="modal-content">
+						<h2 style="margin-top: 0">Сюрприз 🎁</h2>
+						<p>
+							Дорогая Аруна! Поздравляем тебя с 24‑летием. Спасибо, что делишься
+							знаниями и верой в нас. Желаем море кода без багов, смелых
+							проектов и личного счастья!
+						</p>
+						<div
+							style="
+								display: flex;
+								gap: 12px;
+								justify-content: flex-end;
+								margin-top: 18px;
+							"
+						>
+							<button class="btn ghost" id="closeModal">Закрыть</button>
+							<button class="btn" id="sendConf">Праздновать!</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<script src="./script.js"></script>
+	</body>
+</html>
